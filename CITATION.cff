@@ -39,24 +39,23 @@ references:
   - type: article
     title: >
       A Simulation-Based Framework for Fatigue-Aware Task Reallocation 
-      in Human-Robot Collaboration: Statistical Verification with 
+      in Human-Robot Collaboration: Software Verification With 
       1000-Episode Digital Twin
     authors:
       - family-names: Urrea
         given-names: Claudio
     journal: "IEEE Access"
     year: 2026
-    volume: TBD
-    issue: TBD
-    start: TBD
-    end: TBD
-    doi: "10.6084/m9.figshare.30983713"
+    volume: 14
+    start: 56427
+    end: 56447
+    doi: "10.1109/ACCESS.2026.3681728"
 
 preferred-citation:
   type: article
   title: >
     A Simulation-Based Framework for Fatigue-Aware Task Reallocation 
-    in Human-Robot Collaboration: Statistical Verification with 
+    in Human-Robot Collaboration: Software Verification With 
     1000-Episode Digital Twin
   authors:
     - family-names: Urrea
@@ -66,4 +65,8 @@ preferred-citation:
       orcid: "https://orcid.org/0000-0001-7197-8928"
   journal: "IEEE Access"
   year: 2026
-  doi: "10.6084/m9.figshare.30983713"
+  volume: 14
+  start: 56427
+  end: 56447
+  doi: "10.1109/ACCESS.2026.3681728"
+  url: "https://doi.org/10.1109/ACCESS.2026.3681728"

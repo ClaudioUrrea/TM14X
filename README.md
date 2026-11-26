@@ -10,9 +10,9 @@
 
 This repository contains the complete simulation framework, dataset, and analysis code for the paper:
 
-**"A Simulation-Based Framework for Fatigue-Aware Task Reallocation in Human-Robot Collaboration: Statistical Verification with 1000-Episode Digital Twin"**
+**"A Simulation-Based Framework for Fatigue-Aware Task Reallocation in Human–Robot Collaboration: Software Verification With 1000-Episode Digital Twin"**
 
-Published in: IEEE Access (2026)
+Published in: *IEEE Access*, vol. 14, pp. 56427–56447, 2026. https://doi.org/10.1109/ACCESS.2026.3681728
 
 **Author:** Claudio Urrea  
 **Affiliation:** Universidad de Santiago de Chile  
@@ -259,13 +259,12 @@ If you use this code or data, please cite:
   author={Urrea, Claudio},
   journal={IEEE Access}, 
   title={A Simulation-Based Framework for Fatigue-Aware Task 
-         Reallocation in Human-Robot Collaboration: Statistical 
-         Verification with 1000-Episode Digital Twin}, 
+         Reallocation in Human--Robot Collaboration: Software 
+         Verification With 1000-Episode Digital Twin}, 
   year={2026},
-  volume={},
-  number={},
-  pages={},
-  doi={}
+  volume={14},
+  pages={56427--56447},
+  doi={10.1109/ACCESS.2026.3681728}
 }
 ```
 
